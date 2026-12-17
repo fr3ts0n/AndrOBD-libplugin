@@ -79,61 +79,6 @@
     </issue>
 
     <issue
-        id="MissingTranslation"
-        message="&quot;configure&quot; is not translated in &quot;bg&quot; (Bulgarian) or &quot;sq&quot; (Albanian)"
-        errorLine1="    &lt;string name=&quot;configure&quot;>Configure&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="3"
-            column="13"/>
-    </issue>
-
-    <issue
-        id="MissingTranslation"
-        message="&quot;perform_action&quot; is not translated in &quot;bg&quot; (Bulgarian)"
-        errorLine1="    &lt;string name=&quot;perform_action&quot;>Perform action&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="4"
-            column="13"/>
-    </issue>
-
-    <issue
-        id="MissingTranslation"
-        message="&quot;identify_plugins&quot; is not translated in &quot;bg&quot; (Bulgarian) or &quot;fa&quot; (Persian)"
-        errorLine1="    &lt;string name=&quot;identify_plugins&quot;>Identify plugins&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="5"
-            column="13"/>
-    </issue>
-
-    <issue
-        id="MissingTranslation"
-        message="&quot;release_history&quot; is not translated in &quot;bg&quot; (Bulgarian) or &quot;fa&quot; (Persian)"
-        errorLine1="    &lt;string name=&quot;release_history&quot;>Release history …&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="9"
-            column="13"/>
-    </issue>
-
-    <issue
-        id="MissingTranslation"
-        message="&quot;donation&quot; is not translated in &quot;bg&quot; (Bulgarian) or &quot;fa&quot; (Persian)"
-        errorLine1="    &lt;string name=&quot;donation&quot;>Support project …&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="11"
-            column="13"/>
-    </issue>
-
-    <issue
         id="ExportedService"
         message="Exported service does not require permission"
         errorLine1="        &lt;service android:name=&quot;.Plugin&quot;"

@@ -22,9 +22,11 @@ android {
 
     lint {
         // Existing findings are grandfathered into this baseline rather than fixed
-        // individually -- fixing them is real, separate effort. New lint issues not
+        // individually -- fixing them is real, separate effort. New lint errors not
         // in the baseline still fail the build.
         baseline = file("lint-baseline.xml")
+        // Translations are contributed incrementally; Android falls back to default strings.
+        warning 'MissingTranslation'
     }
 }
 dependencies {
